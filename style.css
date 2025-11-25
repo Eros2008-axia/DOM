@@ -1,0 +1,11 @@
+.invisible {
+    display: none;
+
+}
+
+.card {
+    border: 1px solid salmon;
+    padding: 8px;
+    border-radius: 8px;
+}
+
